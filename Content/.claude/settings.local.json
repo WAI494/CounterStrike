@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd \"E:/ConterStrike/Content/BluePrints/AI/BP_EnemyBase.uasset\")",
+      "Bash(python *)",
+      "Bash(py --version)",
+      "Bash(/c/Windows/py.exe --version)",
+      "Bash(py _extract_strings.py)",
+      "Bash(py _extract2.py)"
+    ]
+  }
+}
